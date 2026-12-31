@@ -38,7 +38,7 @@ The files can also be imported by hand:
 - `european-capitals.flipcards.json`: flags and country names, answer with the capital, in English,
   German, French or Spanish
 - `spanish-basic-words.flipcards.json`: 30 everyday words in English, German or French, answer in Spanish
-- `arabic-numbers.flipcards.json`: the ten Arabic digits (`٥`), answer with the digit (`5`)
+- `arabic-numbers.flipcards.json`: the numbers 0 to 10 in Arabic digits (`٥`), answer with the number (`5`)
 - `arabic-letters.flipcards.json`: the 28 letters of the Arabic alphabet, answer with one Latin
   character (`ب` is `b`, `ش` is `š`, `ع` is `3`). The marks tell apart letters such as `ḥ` (ح) and
   `h` (ه); typing the plain letter is accepted.

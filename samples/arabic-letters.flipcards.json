@@ -1,0 +1,437 @@
+{
+  "format": "flipcards-stack",
+  "version": 1,
+  "stack": {
+    "id": "sample-arabic-letters",
+    "name": "Arabic letters",
+    "languages": [
+      "en",
+      "de",
+      "fr",
+      "es"
+    ],
+    "cards": [
+      {
+        "id": "letter-01",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ا"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "alif"
+          }
+        }
+      },
+      {
+        "id": "letter-02",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ب"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "ba"
+          }
+        }
+      },
+      {
+        "id": "letter-03",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ت"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "ta"
+          }
+        }
+      },
+      {
+        "id": "letter-04",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ث"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "tha"
+          }
+        }
+      },
+      {
+        "id": "letter-05",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ج"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "jim"
+          }
+        }
+      },
+      {
+        "id": "letter-06",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ح"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "ḥa"
+          }
+        }
+      },
+      {
+        "id": "letter-07",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "خ"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "kha"
+          }
+        }
+      },
+      {
+        "id": "letter-08",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "د"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "dal"
+          }
+        }
+      },
+      {
+        "id": "letter-09",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ذ"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "dhal"
+          }
+        }
+      },
+      {
+        "id": "letter-10",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ر"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "ra"
+          }
+        }
+      },
+      {
+        "id": "letter-11",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ز"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "zay"
+          }
+        }
+      },
+      {
+        "id": "letter-12",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "س"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "sin"
+          }
+        }
+      },
+      {
+        "id": "letter-13",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ش"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "shin"
+          }
+        }
+      },
+      {
+        "id": "letter-14",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ص"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "ṣad"
+          }
+        }
+      },
+      {
+        "id": "letter-15",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ض"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "ḍad"
+          }
+        }
+      },
+      {
+        "id": "letter-16",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ط"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "ṭa"
+          }
+        }
+      },
+      {
+        "id": "letter-17",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ظ"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "ẓa"
+          }
+        }
+      },
+      {
+        "id": "letter-18",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ع"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "ayn"
+          }
+        }
+      },
+      {
+        "id": "letter-19",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "غ"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "ghayn"
+          }
+        }
+      },
+      {
+        "id": "letter-20",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ف"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "fa"
+          }
+        }
+      },
+      {
+        "id": "letter-21",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ق"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "qaf"
+          }
+        }
+      },
+      {
+        "id": "letter-22",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ك"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "kaf"
+          }
+        }
+      },
+      {
+        "id": "letter-23",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ل"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "lam"
+          }
+        }
+      },
+      {
+        "id": "letter-24",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "م"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "mim"
+          }
+        }
+      },
+      {
+        "id": "letter-25",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ن"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "nun"
+          }
+        }
+      },
+      {
+        "id": "letter-26",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ه"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "ha"
+          }
+        }
+      },
+      {
+        "id": "letter-27",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "و"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "waw"
+          }
+        }
+      },
+      {
+        "id": "letter-28",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ي"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "ya"
+          }
+        }
+      }
+    ]
+  },
+  "images": {}
+}

@@ -23,7 +23,7 @@ snap cannot read `/tmp`.
 
 ## Sample stacks
 
-`samples/` has four stacks. In the app, `Samples` on the stack list shows every
+`samples/` has six stacks. In the app, `Samples` on the stack list shows every
 `.flipcards.json` file in the `samples/` folder on the `main` branch on GitHub, and `Add` imports
 one. A file pushed there shows up the next time the list is opened, without a new release of the
 app. The list comes from GitHub's API, which allows 60 requests an hour per network without a login.
@@ -38,11 +38,16 @@ The files can also be imported by hand:
 - `european-capitals.flipcards.json`: flags and country names, answer with the capital, in English,
   German, French or Spanish
 - `spanish-basic-words.flipcards.json`: 30 everyday words in English, German or French, answer in Spanish
+- `arabic-numbers.flipcards.json`: 0 to 20, the tens, 100 and 1000 as Arabic digits and words (`٥ – خمسة`),
+  answer with the value and the word in Latin letters (`5 – khamsa`, Modern Standard Arabic)
+- `arabic-letters.flipcards.json`: the 28 letters of the Arabic alphabet, answer with the letter's name
+  in Latin letters (`jim`). A dot under a letter tells apart names such as `ḥa` (ح) and `ha` (ه); typing
+  it without the dot is accepted.
 
 The country outlines come from [Natural Earth](https://www.naturalearthdata.com/) (public domain)
 through the [world-atlas](https://github.com/topojson/world-atlas) package. `samples/tools/` has the
 scripts that made the country shapes and world capitals stacks; how to run them is at the top of
-`country-shapes-svg.mjs` and `world-capitals-stack.cjs`.
+`country-shapes-svg.mjs` and `world-capitals-stack.cjs`. `arabic-stacks.cjs` writes the two Arabic stacks.
 
 ## Languages
 

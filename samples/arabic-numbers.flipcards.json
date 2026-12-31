@@ -16,13 +16,13 @@
         "front": {
           "text": {
             "type": "same",
-            "value": "٠ – صفر"
+            "value": "٠"
           }
         },
         "back": {
           "text": {
             "type": "same",
-            "value": "0 – sifr"
+            "value": "0"
           }
         }
       },
@@ -31,13 +31,13 @@
         "front": {
           "text": {
             "type": "same",
-            "value": "١ – واحد"
+            "value": "١"
           }
         },
         "back": {
           "text": {
             "type": "same",
-            "value": "1 – wahid"
+            "value": "1"
           }
         }
       },
@@ -46,13 +46,13 @@
         "front": {
           "text": {
             "type": "same",
-            "value": "٢ – اثنان"
+            "value": "٢"
           }
         },
         "back": {
           "text": {
             "type": "same",
-            "value": "2 – ithnan"
+            "value": "2"
           }
         }
       },
@@ -61,13 +61,13 @@
         "front": {
           "text": {
             "type": "same",
-            "value": "٣ – ثلاثة"
+            "value": "٣"
           }
         },
         "back": {
           "text": {
             "type": "same",
-            "value": "3 – thalatha"
+            "value": "3"
           }
         }
       },
@@ -76,13 +76,13 @@
         "front": {
           "text": {
             "type": "same",
-            "value": "٤ – أربعة"
+            "value": "٤"
           }
         },
         "back": {
           "text": {
             "type": "same",
-            "value": "4 – arba'a"
+            "value": "4"
           }
         }
       },
@@ -91,13 +91,13 @@
         "front": {
           "text": {
             "type": "same",
-            "value": "٥ – خمسة"
+            "value": "٥"
           }
         },
         "back": {
           "text": {
             "type": "same",
-            "value": "5 – khamsa"
+            "value": "5"
           }
         }
       },
@@ -106,13 +106,13 @@
         "front": {
           "text": {
             "type": "same",
-            "value": "٦ – ستة"
+            "value": "٦"
           }
         },
         "back": {
           "text": {
             "type": "same",
-            "value": "6 – sitta"
+            "value": "6"
           }
         }
       },
@@ -121,13 +121,13 @@
         "front": {
           "text": {
             "type": "same",
-            "value": "٧ – سبعة"
+            "value": "٧"
           }
         },
         "back": {
           "text": {
             "type": "same",
-            "value": "7 – sab'a"
+            "value": "7"
           }
         }
       },
@@ -136,13 +136,13 @@
         "front": {
           "text": {
             "type": "same",
-            "value": "٨ – ثمانية"
+            "value": "٨"
           }
         },
         "back": {
           "text": {
             "type": "same",
-            "value": "8 – thamaniya"
+            "value": "8"
           }
         }
       },
@@ -151,313 +151,13 @@
         "front": {
           "text": {
             "type": "same",
-            "value": "٩ – تسعة"
+            "value": "٩"
           }
         },
         "back": {
           "text": {
             "type": "same",
-            "value": "9 – tis'a"
-          }
-        }
-      },
-      {
-        "id": "number-10",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "١٠ – عشرة"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "10 – ashara"
-          }
-        }
-      },
-      {
-        "id": "number-11",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "١١ – أحد عشر"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "11 – ahada ashar"
-          }
-        }
-      },
-      {
-        "id": "number-12",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "١٢ – اثنا عشر"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "12 – ithna ashar"
-          }
-        }
-      },
-      {
-        "id": "number-13",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "١٣ – ثلاثة عشر"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "13 – thalathata ashar"
-          }
-        }
-      },
-      {
-        "id": "number-14",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "١٤ – أربعة عشر"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "14 – arba'ata ashar"
-          }
-        }
-      },
-      {
-        "id": "number-15",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "١٥ – خمسة عشر"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "15 – khamsata ashar"
-          }
-        }
-      },
-      {
-        "id": "number-16",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "١٦ – ستة عشر"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "16 – sittata ashar"
-          }
-        }
-      },
-      {
-        "id": "number-17",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "١٧ – سبعة عشر"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "17 – sab'ata ashar"
-          }
-        }
-      },
-      {
-        "id": "number-18",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "١٨ – ثمانية عشر"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "18 – thamaniyata ashar"
-          }
-        }
-      },
-      {
-        "id": "number-19",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "١٩ – تسعة عشر"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "19 – tis'ata ashar"
-          }
-        }
-      },
-      {
-        "id": "number-20",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "٢٠ – عشرون"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "20 – ishrun"
-          }
-        }
-      },
-      {
-        "id": "number-30",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "٣٠ – ثلاثون"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "30 – thalathun"
-          }
-        }
-      },
-      {
-        "id": "number-40",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "٤٠ – أربعون"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "40 – arba'un"
-          }
-        }
-      },
-      {
-        "id": "number-50",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "٥٠ – خمسون"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "50 – khamsun"
-          }
-        }
-      },
-      {
-        "id": "number-60",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "٦٠ – ستون"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "60 – sittun"
-          }
-        }
-      },
-      {
-        "id": "number-70",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "٧٠ – سبعون"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "70 – sab'un"
-          }
-        }
-      },
-      {
-        "id": "number-80",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "٨٠ – ثمانون"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "80 – thamanun"
-          }
-        }
-      },
-      {
-        "id": "number-90",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "٩٠ – تسعون"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "90 – tis'un"
-          }
-        }
-      },
-      {
-        "id": "number-100",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "١٠٠ – مئة"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "100 – mi'a"
-          }
-        }
-      },
-      {
-        "id": "number-1000",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "١٠٠٠ – ألف"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "1000 – alf"
+            "value": "9"
           }
         }
       }

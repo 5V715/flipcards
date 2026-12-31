@@ -38,11 +38,10 @@ The files can also be imported by hand:
 - `european-capitals.flipcards.json`: flags and country names, answer with the capital, in English,
   German, French or Spanish
 - `spanish-basic-words.flipcards.json`: 30 everyday words in English, German or French, answer in Spanish
-- `arabic-numbers.flipcards.json`: 0 to 20, the tens, 100 and 1000 as Arabic digits and words (`٥ – خمسة`),
-  answer with the value and the word in Latin letters (`5 – khamsa`, Modern Standard Arabic)
-- `arabic-letters.flipcards.json`: the 28 letters of the Arabic alphabet, answer with the letter's name
-  in Latin letters (`jim`). A dot under a letter tells apart names such as `ḥa` (ح) and `ha` (ه); typing
-  it without the dot is accepted.
+- `arabic-numbers.flipcards.json`: the ten Arabic digits (`٥`), answer with the digit (`5`)
+- `arabic-letters.flipcards.json`: the 28 letters of the Arabic alphabet, answer with one Latin
+  character (`ب` is `b`, `ش` is `š`, `ع` is `3`). The marks tell apart letters such as `ḥ` (ح) and
+  `h` (ه); typing the plain letter is accepted.
 
 The country outlines come from [Natural Earth](https://www.naturalearthdata.com/) (public domain)
 through the [world-atlas](https://github.com/topojson/world-atlas) package. `samples/tools/` has the

@@ -22,7 +22,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "alif"
+            "value": "ā"
           }
         }
       },
@@ -37,7 +37,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "ba"
+            "value": "b"
           }
         }
       },
@@ -52,7 +52,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "ta"
+            "value": "t"
           }
         }
       },
@@ -67,7 +67,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "tha"
+            "value": "ṯ"
           }
         }
       },
@@ -82,7 +82,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "jim"
+            "value": "j"
           }
         }
       },
@@ -97,7 +97,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "ḥa"
+            "value": "ḥ"
           }
         }
       },
@@ -112,7 +112,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "kha"
+            "value": "ḫ"
           }
         }
       },
@@ -127,7 +127,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "dal"
+            "value": "d"
           }
         }
       },
@@ -142,7 +142,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "dhal"
+            "value": "ḏ"
           }
         }
       },
@@ -157,7 +157,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "ra"
+            "value": "r"
           }
         }
       },
@@ -172,7 +172,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "zay"
+            "value": "z"
           }
         }
       },
@@ -187,7 +187,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "sin"
+            "value": "s"
           }
         }
       },
@@ -202,7 +202,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "shin"
+            "value": "š"
           }
         }
       },
@@ -217,7 +217,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "ṣad"
+            "value": "ṣ"
           }
         }
       },
@@ -232,7 +232,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "ḍad"
+            "value": "ḍ"
           }
         }
       },
@@ -247,7 +247,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "ṭa"
+            "value": "ṭ"
           }
         }
       },
@@ -262,7 +262,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "ẓa"
+            "value": "ẓ"
           }
         }
       },
@@ -277,7 +277,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "ayn"
+            "value": "3"
           }
         }
       },
@@ -292,7 +292,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "ghayn"
+            "value": "ġ"
           }
         }
       },
@@ -307,7 +307,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "fa"
+            "value": "f"
           }
         }
       },
@@ -322,7 +322,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "qaf"
+            "value": "q"
           }
         }
       },
@@ -337,7 +337,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "kaf"
+            "value": "k"
           }
         }
       },
@@ -352,7 +352,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "lam"
+            "value": "l"
           }
         }
       },
@@ -367,7 +367,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "mim"
+            "value": "m"
           }
         }
       },
@@ -382,7 +382,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "nun"
+            "value": "n"
           }
         }
       },
@@ -397,7 +397,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "ha"
+            "value": "h"
           }
         }
       },
@@ -412,7 +412,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "waw"
+            "value": "w"
           }
         }
       },
@@ -427,7 +427,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "ya"
+            "value": "y"
           }
         }
       }

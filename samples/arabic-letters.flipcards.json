@@ -22,7 +22,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "ā"
+            "value": "a"
           }
         }
       },
@@ -61,66 +61,6 @@
         "front": {
           "text": {
             "type": "same",
-            "value": "ث"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "ṯ"
-          }
-        }
-      },
-      {
-        "id": "letter-05",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "ج"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "j"
-          }
-        }
-      },
-      {
-        "id": "letter-06",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "ح"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "ḥ"
-          }
-        }
-      },
-      {
-        "id": "letter-07",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "خ"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "ḫ"
-          }
-        }
-      },
-      {
-        "id": "letter-08",
-        "front": {
-          "text": {
-            "type": "same",
             "value": "د"
           }
         },
@@ -132,22 +72,7 @@
         }
       },
       {
-        "id": "letter-09",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "ذ"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "ḏ"
-          }
-        }
-      },
-      {
-        "id": "letter-10",
+        "id": "letter-05",
         "front": {
           "text": {
             "type": "same",
@@ -162,7 +87,7 @@
         }
       },
       {
-        "id": "letter-11",
+        "id": "letter-06",
         "front": {
           "text": {
             "type": "same",
@@ -177,7 +102,7 @@
         }
       },
       {
-        "id": "letter-12",
+        "id": "letter-07",
         "front": {
           "text": {
             "type": "same",
@@ -192,112 +117,7 @@
         }
       },
       {
-        "id": "letter-13",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "ش"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "š"
-          }
-        }
-      },
-      {
-        "id": "letter-14",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "ص"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "ṣ"
-          }
-        }
-      },
-      {
-        "id": "letter-15",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "ض"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "ḍ"
-          }
-        }
-      },
-      {
-        "id": "letter-16",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "ط"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "ṭ"
-          }
-        }
-      },
-      {
-        "id": "letter-17",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "ظ"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "ẓ"
-          }
-        }
-      },
-      {
-        "id": "letter-18",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "ع"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "3"
-          }
-        }
-      },
-      {
-        "id": "letter-19",
-        "front": {
-          "text": {
-            "type": "same",
-            "value": "غ"
-          }
-        },
-        "back": {
-          "text": {
-            "type": "same",
-            "value": "ġ"
-          }
-        }
-      },
-      {
-        "id": "letter-20",
+        "id": "letter-08",
         "front": {
           "text": {
             "type": "same",
@@ -312,7 +132,7 @@
         }
       },
       {
-        "id": "letter-21",
+        "id": "letter-09",
         "front": {
           "text": {
             "type": "same",
@@ -327,7 +147,7 @@
         }
       },
       {
-        "id": "letter-22",
+        "id": "letter-10",
         "front": {
           "text": {
             "type": "same",
@@ -342,7 +162,7 @@
         }
       },
       {
-        "id": "letter-23",
+        "id": "letter-11",
         "front": {
           "text": {
             "type": "same",
@@ -357,7 +177,7 @@
         }
       },
       {
-        "id": "letter-24",
+        "id": "letter-12",
         "front": {
           "text": {
             "type": "same",
@@ -372,7 +192,7 @@
         }
       },
       {
-        "id": "letter-25",
+        "id": "letter-13",
         "front": {
           "text": {
             "type": "same",
@@ -387,7 +207,7 @@
         }
       },
       {
-        "id": "letter-26",
+        "id": "letter-14",
         "front": {
           "text": {
             "type": "same",
@@ -402,7 +222,7 @@
         }
       },
       {
-        "id": "letter-27",
+        "id": "letter-15",
         "front": {
           "text": {
             "type": "same",
@@ -417,7 +237,7 @@
         }
       },
       {
-        "id": "letter-28",
+        "id": "letter-16",
         "front": {
           "text": {
             "type": "same",
@@ -427,7 +247,7 @@
         "back": {
           "text": {
             "type": "same",
-            "value": "y"
+            "value": "j"
           }
         }
       }

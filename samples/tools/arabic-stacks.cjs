@@ -1,24 +1,21 @@
 // Writes samples/arabic-numbers.flipcards.json and samples/arabic-letters.flipcards.json.
 // Run: node samples/tools/arabic-stacks.cjs
 //
-// Every card is one character on each side, and the answers can be typed without an Arabic
-// keyboard. The marks on letters (ṯ, ḥ, ḫ, ḏ, š, ṣ, ḍ, ṭ, ẓ, ġ) tell apart letters that would
-// otherwise share an answer; the app ignores them when it compares, so "h" is accepted for "ḥ".
+// Every card is one character on each side (the number 10 is two), and the answers can be typed
+// without an Arabic keyboard.
 const fs = require('fs');
 const path = require('path');
 const LANGUAGES = ['en', 'de', 'fr', 'es'];
 
-// The 28 letters in alphabet order, each with one Latin character: DIN 31635, except j for ج
-// and 3 for ع (as in chat Arabic), which can be typed.
+// Only the letters that stand for one German letter, in alphabet order. The other twelve
+// (ث ج ح خ ذ ش ص ض ط ظ ع غ) have no single German letter and are left out.
 const letters = [
-  ['ا', 'ā'], ['ب', 'b'], ['ت', 't'], ['ث', 'ṯ'], ['ج', 'j'], ['ح', 'ḥ'], ['خ', 'ḫ'],
-  ['د', 'd'], ['ذ', 'ḏ'], ['ر', 'r'], ['ز', 'z'], ['س', 's'], ['ش', 'š'], ['ص', 'ṣ'],
-  ['ض', 'ḍ'], ['ط', 'ṭ'], ['ظ', 'ẓ'], ['ع', '3'], ['غ', 'ġ'], ['ف', 'f'], ['ق', 'q'],
-  ['ك', 'k'], ['ل', 'l'], ['م', 'm'], ['ن', 'n'], ['ه', 'h'], ['و', 'w'], ['ي', 'y'],
+  ['ا', 'a'], ['ب', 'b'], ['ت', 't'], ['د', 'd'], ['ر', 'r'], ['ز', 'z'], ['س', 's'], ['ف', 'f'],
+  ['ق', 'q'], ['ك', 'k'], ['ل', 'l'], ['م', 'm'], ['ن', 'n'], ['ه', 'h'], ['و', 'w'], ['ي', 'j'],
 ];
 
-// 5 becomes ٥.
-const arabicDigit = n => String.fromCharCode(0x0660 + n);
+// 10 becomes ١٠.
+const arabicDigits = n => String(n).replace(/\d/g, d => String.fromCharCode(0x0660 + Number(d)));
 const same = value => ({ text: { type: 'same', value } });
 
 function write(slug, name, cards) {
@@ -32,9 +29,9 @@ function write(slug, name, cards) {
   console.log(slug + ':', cards.length, 'cards');
 }
 
-write('arabic-numbers', 'Arabic numbers', [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map(value => ({
+write('arabic-numbers', 'Arabic numbers', [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(value => ({
   id: 'number-' + value,
-  front: same(arabicDigit(value)),
+  front: same(arabicDigits(value)),
   back: same(String(value)),
 })));
 

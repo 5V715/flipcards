@@ -160,6 +160,21 @@
             "value": "9"
           }
         }
+      },
+      {
+        "id": "number-10",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "١٠"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "10"
+          }
+        }
       }
     ]
   },

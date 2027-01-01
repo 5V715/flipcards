@@ -61,6 +61,51 @@
         "front": {
           "text": {
             "type": "same",
+            "value": "ث"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "th"
+          }
+        }
+      },
+      {
+        "id": "letter-05",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ج"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "dsch"
+          }
+        }
+      },
+      {
+        "id": "letter-06",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "خ"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "ch"
+          }
+        }
+      },
+      {
+        "id": "letter-07",
+        "front": {
+          "text": {
+            "type": "same",
             "value": "د"
           }
         },
@@ -72,7 +117,22 @@
         }
       },
       {
-        "id": "letter-05",
+        "id": "letter-08",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ذ"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "dh"
+          }
+        }
+      },
+      {
+        "id": "letter-09",
         "front": {
           "text": {
             "type": "same",
@@ -87,7 +147,7 @@
         }
       },
       {
-        "id": "letter-06",
+        "id": "letter-10",
         "front": {
           "text": {
             "type": "same",
@@ -102,7 +162,7 @@
         }
       },
       {
-        "id": "letter-07",
+        "id": "letter-11",
         "front": {
           "text": {
             "type": "same",
@@ -117,7 +177,37 @@
         }
       },
       {
-        "id": "letter-08",
+        "id": "letter-12",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "ش"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "sch"
+          }
+        }
+      },
+      {
+        "id": "letter-13",
+        "front": {
+          "text": {
+            "type": "same",
+            "value": "غ"
+          }
+        },
+        "back": {
+          "text": {
+            "type": "same",
+            "value": "gh"
+          }
+        }
+      },
+      {
+        "id": "letter-14",
         "front": {
           "text": {
             "type": "same",
@@ -132,7 +222,7 @@
         }
       },
       {
-        "id": "letter-09",
+        "id": "letter-15",
         "front": {
           "text": {
             "type": "same",
@@ -147,7 +237,7 @@
         }
       },
       {
-        "id": "letter-10",
+        "id": "letter-16",
         "front": {
           "text": {
             "type": "same",
@@ -162,7 +252,7 @@
         }
       },
       {
-        "id": "letter-11",
+        "id": "letter-17",
         "front": {
           "text": {
             "type": "same",
@@ -177,7 +267,7 @@
         }
       },
       {
-        "id": "letter-12",
+        "id": "letter-18",
         "front": {
           "text": {
             "type": "same",
@@ -192,7 +282,7 @@
         }
       },
       {
-        "id": "letter-13",
+        "id": "letter-19",
         "front": {
           "text": {
             "type": "same",
@@ -207,7 +297,7 @@
         }
       },
       {
-        "id": "letter-14",
+        "id": "letter-20",
         "front": {
           "text": {
             "type": "same",
@@ -222,7 +312,7 @@
         }
       },
       {
-        "id": "letter-15",
+        "id": "letter-21",
         "front": {
           "text": {
             "type": "same",
@@ -237,7 +327,7 @@
         }
       },
       {
-        "id": "letter-16",
+        "id": "letter-22",
         "front": {
           "text": {
             "type": "same",

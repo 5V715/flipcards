@@ -56,6 +56,19 @@ A play language without a translation, such as `it`, shows the interface in Engl
 are in `src/commonMain/kotlin/dev/silas/flipcards/i18n/Strings.kt`; a new language is one more
 `Strings` there plus an entry in `uiLanguages`.
 
+## Offline and installing
+
+The app can be installed from the browser (`Install app` or `Add to Home Screen`) and then opens in
+its own window. After one visit with a connection it also opens without one:
+`src/jsMain/resources/sw.js` is a service worker that keeps a copy of the app's files. With a
+connection it always fetches them from the network, so a new release shows up on the next visit; the
+copy is used when the network fails or does not answer within three seconds. Stacks were stored on
+the device before already. Only `Samples` still needs a connection, as the list comes from GitHub.
+
+`manifest.webmanifest` holds the name, colours and icons. The PNG icons are renderings of `icon.svg`;
+`icon-maskable-512.png` and `apple-touch-icon.png` have no rounded corners, because Android and iOS
+cut their own shape.
+
 ## How it is built
 
 - `src/commonMain` holds everything that needs no browser: the model, the play logic, the
@@ -86,6 +99,8 @@ Stack list
 
 - [ ] Picking `Deutsch` turns every label into German, also after a reload.
 - [ ] `Samples` lists the stack files in `samples/` on `main`. `Add` shows `Adding…`, then `✓ Added`, and the stack appears below. Offline, a message says the list could not be loaded.
+- [ ] After one visit with a connection, the app opens in flight mode with all stacks; `Samples` says the list could not be loaded. Back online, a reload shows the newest release.
+- [ ] The browser offers to install the app; installed, it opens in its own window with the Flipcards icon.
 - [ ] With no stacks, the empty message shows. `New stack` opens the editor; going back shows `New stack`, `0 cards · en`.
 - [ ] `Export` downloads `new-stack.flipcards.json`; importing that file adds `New stack (2)`.
 - [ ] Importing any other `.json` file shows `This is not a Flipcards stack file.`, and `Dismiss` removes it.

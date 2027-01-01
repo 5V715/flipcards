@@ -1,17 +1,18 @@
 // Writes samples/arabic-numbers.flipcards.json and samples/arabic-letters.flipcards.json.
 // Run: node samples/tools/arabic-stacks.cjs
 //
-// Every card is one character on each side (the number 10 is two), and the answers can be typed
-// without an Arabic keyboard.
+// Every card shows one number or letter, and the answers can be typed without an Arabic keyboard.
 const fs = require('fs');
 const path = require('path');
 const LANGUAGES = ['en', 'de', 'fr', 'es'];
 
-// Only the letters that stand for one German letter, in alphabet order. The other twelve
-// (ث ج ح خ ذ ش ص ض ط ظ ع غ) have no single German letter and are left out.
+// The letters that can be written the German way, in alphabet order: with one letter where one
+// matches, else with the usual group of letters (sch, ch, dsch). The other six (ح ص ض ط ظ ع) have
+// sounds German has no spelling for and are left out.
 const letters = [
-  ['ا', 'a'], ['ب', 'b'], ['ت', 't'], ['د', 'd'], ['ر', 'r'], ['ز', 'z'], ['س', 's'], ['ف', 'f'],
-  ['ق', 'q'], ['ك', 'k'], ['ل', 'l'], ['م', 'm'], ['ن', 'n'], ['ه', 'h'], ['و', 'w'], ['ي', 'j'],
+  ['ا', 'a'], ['ب', 'b'], ['ت', 't'], ['ث', 'th'], ['ج', 'dsch'], ['خ', 'ch'], ['د', 'd'], ['ذ', 'dh'],
+  ['ر', 'r'], ['ز', 'z'], ['س', 's'], ['ش', 'sch'], ['غ', 'gh'], ['ف', 'f'], ['ق', 'q'], ['ك', 'k'],
+  ['ل', 'l'], ['م', 'm'], ['ن', 'n'], ['ه', 'h'], ['و', 'w'], ['ي', 'j'],
 ];
 
 // 10 becomes ١٠.

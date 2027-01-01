@@ -39,9 +39,9 @@ The files can also be imported by hand:
   German, French or Spanish
 - `spanish-basic-words.flipcards.json`: 30 everyday words in English, German or French, answer in Spanish
 - `arabic-numbers.flipcards.json`: the numbers 0 to 10 in Arabic digits (`٥`), answer with the number (`5`)
-- `arabic-letters.flipcards.json`: the 16 Arabic letters that stand for one German letter, answer
-  with that letter (`ب` is `b`, `ي` is `j`). The twelve letters without a single German letter, such
-  as `ش` (sch) and `خ` (ch), are left out.
+- `arabic-letters.flipcards.json`: 22 Arabic letters, answer the German way: with one letter where
+  one matches (`ب` is `b`, `ي` is `j`), else with the usual group (`ش` is `sch`, `خ` is `ch`, `ج` is
+  `dsch`). The six letters whose sounds German cannot spell (`ح ص ض ط ظ ع`) are left out.
 
 The country outlines come from [Natural Earth](https://www.naturalearthdata.com/) (public domain)
 through the [world-atlas](https://github.com/topojson/world-atlas) package. `samples/tools/` has the
